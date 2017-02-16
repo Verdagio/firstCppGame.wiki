@@ -11,10 +11,10 @@ I have successfully started my first CPP & UE4 project, this project contains a 
 In the projects current state I have successfully added a class DoorControl.cpp which allows a player to manipulate a door. The play steps onto a pressure plate which opens a door. I will soon add functionality which will see the door shut once the player steps off said pressure plate. This would mean the player will be required to place an object on the pressure plate to keep the door open. I also hope to add a direct interaction with the door that will allow the player to try open the door by pressing a key, which will return a message to player informing them that it is locked.
 
     void UDoorControl::OpenDoor() {
-	//Open the door... need to find the owner first (the door itself)
-	AActor* Owner = GetOwner();
-	//next set the rotation using FRotator.
-	Owner->SetActorRotation(FRotator(0.f, 125.f, 0.f));
+        //Open the door... need to find the owner first (the door itself)
+        AActor* Owner = GetOwner();
+        //next set the rotation using FRotator.
+        Owner->SetActorRotation(FRotator(0.f, 125.f, 0.f));
     }//open door
 
     // if the trigger (the player) steps into the trigger volume area make something happen..
