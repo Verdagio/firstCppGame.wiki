@@ -1,7 +1,5 @@
-Welcome to the firstCppGame wiki!
-
 # Development log - 15/02/2017
-
+### Log entry #1
 ## Summary
 Unreal engine project has now been created and project started. Currently building prototype that will test numerous functions, that will be present in the final project.
 
