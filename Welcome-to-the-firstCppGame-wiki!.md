@@ -22,7 +22,7 @@ In the projects current state I have successfully added a class DoorControl.cpp 
 
 ## Key points
 * Small room built which is traversal.
-* Successfully built a simple event handler (shown above) 
+* Successfully built a simple event (shown above) 
 
 
 ## Conclusion
